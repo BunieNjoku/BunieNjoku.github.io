@@ -576,13 +576,16 @@ canvas.fluid {
 
 /* scroll reveal */
 
-.reveal {
+/* sections are hidden only once the head script has set .js, so the
+   page stays readable if scripts do not load */
+
+.js .reveal {
   opacity: 0;
   transform: translateY(20px);
   transition: opacity 650ms ease, transform 650ms ease;
 }
 
-.reveal.is-visible { opacity: 1; transform: none; }
+.js .reveal.is-visible { opacity: 1; transform: none; }
 
 /* home cells animate in on load */
 
@@ -655,7 +658,7 @@ canvas.fluid {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .hero .cell { animation: none; opacity: 1; transform: none; }
-  .reveal { opacity: 1; transform: none; transition: none; }
+  .js .reveal { opacity: 1; transform: none; transition: none; }
 }
 
 /* ---------- skip link & focus ---------- */
@@ -776,7 +779,7 @@ canvas.fluid {
 
   body { background: #fff; color: #111; }
 
-  .reveal { opacity: 1; transform: none; }
+  .js .reveal { opacity: 1; transform: none; }
 
   .case {
     display: block;

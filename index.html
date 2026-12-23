@@ -17,6 +17,7 @@
   <link rel="preload" href="assets/fonts/archivo-300-900-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/ibm-plex-mono-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -28,8 +29,14 @@
   "jobTitle": "Network and Systems Engineer, Researcher in Quantum Communication",
   "description": "Network and systems engineer specializing in high-capacity optical backbones, carrier-scale IP/MPLS-TE deployment, cross-plane orchestration, hybrid quantum-classical networking and privacy-preserving distributed AI.",
   "affiliation": {
-    "@type": "CollegeOrUniversity",
-    "name": "Technische Universität Dresden"
+    "@type": "OrganizationRole",
+    "roleName": "Research Associate",
+    "startDate": "2023-02",
+    "endDate": "2026-12",
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "Technische Universität Dresden"
+    }
   },
   "alumniOf": [
     {
@@ -47,6 +54,8 @@
     "Entanglement distribution",
     "Time synchronization",
     "IP/MPLS carrier networks",
+    "EVPN/VXLAN data centre fabrics",
+    "Private 5G campus networks",
     "High-capacity optical transport",
     "5G and 6G networks",
     "Network orchestration",
@@ -114,7 +123,7 @@
         <section class="cell">
           <h2 class="cell-label mono">Work</h2>
           <p class="cell-note">
-            A federally funded quantum campus network programme: three-node
+            A federally funded quantum campus network program: three-node
             testbed, entanglement distribution in telecom racks, and four
             patent applications with Deutsche Telekom T-Labs. Before that,
             carrier deployment and operations with Nokia: 400+ network
@@ -162,7 +171,7 @@
               real-time control software for a three-node testbed whose
               quantum-dot sources hold 95-98% entangled-state fidelity in
               standard telecom racks, with entanglement-derived
-              synchronization at picosecond precision in simulation.
+              synchronization at picosecond precision in emulation.
             </p>
             <a class="cell-more mono" href="about.html">Full profile</a>
           </div>
@@ -191,7 +200,7 @@
             <p class="mono row-group"><span class="mono-accent">QD-CamNetz</span>, quantum campus network</p>
             <a class="row" href="work.html#qd-camnetz">
               <span class="row-name">QD-CamNetz</span>
-              <span class="row-desc">Three-node hybrid quantum-classical framework: real-time control software, clock synchronization, telemetry and automated test</span>            </a>
+              <span class="row-desc">Three-node hybrid quantum-classical framework: real-time control software, clock synchronization, monitoring, private 5G operation and automated test</span>            </a>
             <a class="row" href="work.html#patents">
               <span class="row-name">Patents with T-Labs</span>
               <span class="row-desc">Four applications filed, on time synchronization, shared randomness, scheduling and resource allocation for 5G-Advanced and 6G</span>            </a>
@@ -202,6 +211,9 @@
             <a class="row" href="work.html#nokia-aggregation">
               <span class="row-name">Service-Aware Aggregation Expansion</span>
               <span class="row-desc">Backbone upgrades from 10/40 to 100/400&nbsp;Gbit/s across six sites, and 25+ live traffic migrations with zero customer impact</span>            </a>
+            <a class="row" href="work.html#nokia-datacentre">
+              <span class="row-name">Data Centre Fabric Rollout</span>
+              <span class="row-desc">Nokia 7220 IXR switches running SR Linux in an EVPN/VXLAN fabric on a live customer network across 20+ sites</span>            </a>
             <a class="row" href="work.html#nokia-operations">
               <span class="row-name">Operations and Support</span>
               <span class="row-desc">On-call rotation, root cause analysis, method of procedure and rollback plans, and acceptance through to ready-for-service handover</span>            </a>
@@ -223,7 +235,7 @@
           <li><a href="https://www.tum.de/" target="_blank" rel="noopener"><span class="partner-name">TU M&uuml;nchen</span><span class="mono">Project partner</span></a></li>
           <li><a href="https://www.forschung-it-sicherheit-kommunikationssysteme.de/projekte/quiet" target="_blank" rel="noopener"><span class="partner-name">QUIET</span><span class="mono">Affiliated</span></a></li>
           <li><a href="https://www.forschung-it-sicherheit-kommunikationssysteme.de/projekte/quarks" target="_blank" rel="noopener"><span class="partner-name">QUARKS</span><span class="mono">Affiliated</span></a></li>
-          <li><a href="https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/5-G/KoPa45/Sicherheit-und-Resilienz-5G-6G/TSP4-QSyncNextG/TSP4-QSyncNextG_node.html" target="_blank" rel="noopener"><span class="partner-name">QsyncNextG</span><span class="mono">Affiliated</span></a></li>
+          <li><a href="https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/5-G/KoPa45/Sicherheit-und-Resilienz-5G-6G/TSP4-QSyncNextG/TSP4-QSyncNextG_node.html" target="_blank" rel="noopener"><span class="partner-name">QSyncNextG</span><span class="mono">Affiliated</span></a></li>
           <li><a href="https://www.forschung-it-sicherheit-kommunikationssysteme.de/projekte/q-stars" target="_blank" rel="noopener"><span class="partner-name">Q-Stars</span><span class="mono">Affiliated</span></a></li>
         </ul>
         </div>
@@ -262,7 +274,7 @@
               <source srcset="assets/img/presenting.webp" type="image/webp">
               <img src="assets/img/presenting.jpg" alt="Bunie Njoku presenting a live quantum synchronization demonstration" loading="lazy" width="1600" height="1066" decoding="async">
             </picture>
-            <figcaption class="mono">Presenting the QsyncNextG quantum-synchronization demo</figcaption>
+            <figcaption class="mono">Presenting the QSyncNextG quantum-synchronization demo</figcaption>
           </figure>
         </div>
       </div>

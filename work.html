@@ -7,7 +7,7 @@
   <meta name="description" content="Case studies: hybrid quantum-classical networking and privacy-preserving AI on QD-CamNetz at TU Dresden, and carrier deployment, migration and operations work delivered for Nokia.">
   <meta name="theme-color" content="#0b0b0c">
   <meta property="og:title" content="Work | Bunie Njoku">
-  <meta property="og:description" content="Case studies: quantum-network engineering within QD-CamNetz, and carrier-scale Nokia deployment programmes.">
+  <meta property="og:description" content="Case studies: quantum-network engineering within QD-CamNetz, and carrier-scale Nokia deployment programs.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://bunienjoku.github.io/assets/img/presenting.jpg">
   <meta property="og:url" content="https://bunienjoku.github.io/work.html">
@@ -17,6 +17,7 @@
   <link rel="preload" href="assets/fonts/archivo-300-900-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/ibm-plex-mono-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
 
@@ -41,7 +42,7 @@
 
   <main class="page" id="main">
 
-    <p class="case-group mono">QD-CamNetz programme, TU Dresden</p>
+    <p class="case-group mono">QD-CamNetz program, TU Dresden</p>
 
     <article class="case reveal" id="qd-camnetz">
       <header class="case-head">
@@ -93,7 +94,7 @@
           </li>
           <li>
             <span class="stat-num">Picosecond</span>
-            <span class="stat-label mono">Sync precision, simulation</span>
+            <span class="stat-label mono">Sync precision, emulation</span>
           </li>
           <li>
             <span class="stat-num">4</span>
@@ -104,7 +105,7 @@
           Timing is the hard requirement, because quantum links are only
           useful to higher-layer services when it is guaranteed. I developed
           entanglement-derived time synchronization that reaches picosecond
-          precision in simulation, along with shared
+          precision in emulation, along with shared
           randomness and access control mechanisms for
           synchronization-sensitive 5G/6G applications. Quantum randomness
           is treated as a managed resource across the 5G core, radio access
@@ -125,7 +126,9 @@
           Toward the 5G network I integrated a DPLL and DCO on a Renesas
           timing board to discipline base-station clocks, and
           entanglement-derived keys into the 5G core authentication and key
-          agreement (AKA).
+          agreement (AKA). I operated the private 5G campus network day to
+          day, troubleshot UE attach and registration, and ran an Open5GS
+          core with a UERANSIM simulated RAN for integration and testing.
         </p>
         <p>
           On top of that plane I designed a quantum-secured architecture for
@@ -141,14 +144,21 @@
         </p>
         <p>
           I operated the network as the shared platform for a technical
-          workgroup of 30+ engineers and physicists. The platform spans
-          three sites: Linux and Windows hosts with versioned releases in
-          Git, and the classical IP network with addressing, VLANs and VPNs
-          for the quantum hardware, the deployed 5G network and the uplink
-          to the campus network. Telemetry covers every motor, polarizer,
-          time tagger, host and process, with live dashboards and
-          auto-restart on failure. Changepoint detection on clock and link
-          health raises 99% fewer false alarms than fixed thresholds.
+          workgroup of 30+ engineers and physicists. I designed, built and
+          operated the classical IP network across the three sites on
+          enterprise layer 3 Ethernet switching, with addressing and VLANs
+          segmenting the quantum hardware, the deployed 5G network and the
+          uplink to the campus network, and remote access over the
+          university's OpenVPN and eduVPN services. The hosts run Linux and
+          Windows with versioned releases in Git, and I planned backup and
+          disaster recovery for the platform across the three sites.
+        </p>
+        <p>
+          I designed and built the monitoring for every motor, polarizer,
+          time tagger, host and process, with live dashboards, preflight
+          checks, watchdogs and automatic retries. Changepoint detection on
+          clock and link health raises 99% fewer false alarms than fixed
+          thresholds.
         </p>
         <p>
           Changes pass an automated test chain before they reach the live
@@ -177,7 +187,8 @@
         </ul>
         <p>
           The role also covered requirements, documentation and
-          representation. I turned stakeholder requirements into interface
+          representation. I led the work package for network architecture
+          and the protocol stack, turned stakeholder requirements into interface
           definitions and acceptance criteria, wrote the interface
           specifications and test procedures for the quantum-to-classical
           boundary and the node-to-server message set, and kept
@@ -282,13 +293,13 @@
           <li><a href="https://www.tum.de/" target="_blank" rel="noopener"><span class="partner-name">TU M&uuml;nchen</span><span class="mono">Project partner</span></a></li>
           <li><a href="https://www.forschung-it-sicherheit-kommunikationssysteme.de/projekte/quiet" target="_blank" rel="noopener"><span class="partner-name">QUIET</span><span class="mono">Affiliated</span></a></li>
           <li><a href="https://www.forschung-it-sicherheit-kommunikationssysteme.de/projekte/quarks" target="_blank" rel="noopener"><span class="partner-name">QUARKS</span><span class="mono">Affiliated</span></a></li>
-          <li><a href="https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/5-G/KoPa45/Sicherheit-und-Resilienz-5G-6G/TSP4-QSyncNextG/TSP4-QSyncNextG_node.html" target="_blank" rel="noopener"><span class="partner-name">QsyncNextG</span><span class="mono">Affiliated</span></a></li>
+          <li><a href="https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/5-G/KoPa45/Sicherheit-und-Resilienz-5G-6G/TSP4-QSyncNextG/TSP4-QSyncNextG_node.html" target="_blank" rel="noopener"><span class="partner-name">QSyncNextG</span><span class="mono">Affiliated</span></a></li>
           <li><a href="https://www.forschung-it-sicherheit-kommunikationssysteme.de/projekte/q-stars" target="_blank" rel="noopener"><span class="partner-name">Q-Stars</span><span class="mono">Affiliated</span></a></li>
         </ul>
       </div>
     </section>
 
-    <p class="case-group mono">Carrier programmes, Nokia</p>
+    <p class="case-group mono">Carrier programs, Nokia</p>
 
     <article class="case reveal" id="nokia-airtel">
       <header class="case-head">
@@ -298,7 +309,7 @@
       </header>
       <div class="case-body">
         <p>
-          A carrier-scale deployment programme integrating IP/MPLS edge routing,
+          A carrier-scale deployment program integrating IP/MPLS edge routing,
           Ethernet switching and microwave transport for Airtel's multi-site
           network, carrying QoS and VPN tunnelling over microwave-radio
           transport. I configured PTP (IEEE 1588) and SyncE on the IP-RAN
@@ -369,6 +380,28 @@
       </div>
     </article>
 
+    <article class="case reveal" id="nokia-datacentre">
+      <header class="case-head">
+        <p class="case-meta mono"><span class="mono-accent">2018-2021</span>, Nokia ION / Centdoor, Nigeria</p>
+        <h2>Data Centre Fabric Rollout</h2>
+        <p class="case-sub">EVPN/VXLAN on a live customer network.</p>
+      </header>
+      <div class="case-body">
+        <p>
+          I configured Nokia 7220 IXR data centre switches running SR Linux
+          in an EVPN/VXLAN fabric on a live customer network across 20+
+          sites, from prestaging through to live traffic.
+        </p>
+        <p>
+          The data centres were where the core work took place: migrations,
+          upgrades, expansions and troubleshooting. I was the primary
+          responsible engineer for the Nokia NSP (WAN-SDN) servers there,
+          including the two controller upgrades, each run as an
+          operator-approved change.
+        </p>
+      </div>
+    </article>
+
     <article class="case reveal" id="nokia-operations">
       <header class="case-head">
         <p class="case-meta mono"><span class="mono-accent">2018-2021</span>, Nokia ION / Centdoor, Nigeria</p>
@@ -382,8 +415,9 @@
           service-affecting events, working to ITIL incident, change and
           problem management. I was the onsite and remote technical support
           for the customer's network teams through deployment, acceptance
-          testing and fault isolation, escalating complex issues to higher
-          support tiers.
+          testing and fault isolation, and ran proofs of concept and
+          demonstrations of Nokia platforms and features for those teams
+          ahead of rollout.
         </p>
         <p>
           For each change window I authored the method of procedure and the
