@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Work | Bunie Njoku</title>
-  <meta name="description" content="Case studies: hybrid quantum-classical networking and privacy-preserving AI on QD-CamNetz at TU Dresden, and carrier deployment programmes delivered for Nokia.">
+  <meta name="description" content="Case studies: hybrid quantum-classical networking and privacy-preserving AI on QD-CamNetz at TU Dresden, and carrier deployment, migration and operations work delivered for Nokia.">
   <meta name="theme-color" content="#0b0b0c">
   <meta property="og:title" content="Work | Bunie Njoku">
   <meta property="og:description" content="Case studies: quantum-network engineering within QD-CamNetz, and carrier-scale Nokia deployment programmes.">
@@ -45,7 +45,7 @@
 
     <article class="case reveal" id="qd-camnetz">
       <header class="case-head">
-        <p class="case-meta mono"><span class="mono-accent">2022-2026</span>, TU Dresden, BMBF-funded</p>
+        <p class="case-meta mono"><span class="mono-accent">2023-2026</span>, TU Dresden, BMBF-funded</p>
         <h2>QD-CamNetz</h2>
         <p class="case-sub">The first 5G quantum campus network.</p>
       </header>
@@ -59,13 +59,21 @@
           industrial applications.
         </p>
         <p>
-          My work sits between the quantum layer and the classical network.
+          My work sat between the quantum layer and the classical network.
           I architected the three-node hybrid quantum-classical framework
           built on deterministic semiconductor quantum-dot entanglement
           sources, including its functional interfaces, resource
-          abstractions and control and data plane protocol interactions,
-          and wrote the node-level processing and control software that
-          distributes entanglement across the nodes.
+          abstractions and control and data plane protocol interactions.
+          I developed the real-time control software for the three nodes
+          and their server over a custom TCP protocol, from time-tagger
+          acquisition through closed-loop control to delivery of time,
+          randomness and keys to the 5G network.
+        </p>
+        <p>
+          The control software integrates time taggers, motorized
+          waveplates over Modbus TCP and vendor SDKs, with calibration and
+          preflight checks on every run. A compressed binary timestamp
+          transport between nodes cut traffic from the busiest node by 32%.
         </p>
         <p>
           The nodes are modular and relocatable, with integrated cryogenics,
@@ -104,6 +112,22 @@
           toward 6G.
         </p>
         <p>
+          On the testbed, clock synchronization runs over the three fibre
+          links with PI discipline, laser-reference syntonization and
+          holdover on link loss. I characterized the clocks with Allan
+          deviation, TDEV and MTIE against IEEE 1588 and ITU-T
+          requirements, and added a triangle-closure check and a
+          least-squares network time solution to localize faults. Tuning
+          the PI controller gains by Bayesian optimization cut steady-state
+          timing error by 14% with 97% fewer evaluations than grid search.
+        </p>
+        <p>
+          Toward the 5G network I integrated a DPLL and DCO on a Renesas
+          timing board to discipline base-station clocks, and
+          entanglement-derived keys into the 5G core authentication and key
+          agreement (AKA).
+        </p>
+        <p>
           On top of that plane I designed a quantum-secured architecture for
           privacy-preserving AI. Entanglement-derived keys from the
           quantum-dot sources protect federated learning traffic
@@ -116,14 +140,62 @@
           system-level KPI evaluation.
         </p>
         <p>
-          The role goes beyond implementation. I turn stakeholder
-          requirements into interface definitions and acceptance criteria,
-          keep traceability from design assumptions to test evidence, and
-          coordinate interfaces, scope and delivery milestones across
+          I operated the network as the shared platform for a technical
+          workgroup of 30+ engineers and physicists. The platform spans
+          three sites: Linux and Windows hosts with versioned releases in
+          Git, and the classical IP network with addressing, VLANs and VPNs
+          for the quantum hardware, the deployed 5G network and the uplink
+          to the campus network. Telemetry covers every motor, polarizer,
+          time tagger, host and process, with live dashboards and
+          auto-restart on failure. Changepoint detection on clock and link
+          health raises 99% fewer false alarms than fixed thresholds.
+        </p>
+        <p>
+          Changes pass an automated test chain before they reach the live
+          system: unit and regression tests, hardware-in-the-loop and
+          fault-injection tests, and an acceptance gate on every run,
+          backed by a digital twin of the full network. A local LLM
+          summarizes test campaigns from the run logs.
+        </p>
+        <ul class="stats">
+          <li>
+            <span class="stat-num">30+</span>
+            <span class="stat-label mono">Engineers and physicists on the platform</span>
+          </li>
+          <li>
+            <span class="stat-num">99%</span>
+            <span class="stat-label mono">Fewer false alarms than fixed thresholds</span>
+          </li>
+          <li>
+            <span class="stat-num">32%</span>
+            <span class="stat-label mono">Less traffic from the busiest node</span>
+          </li>
+          <li>
+            <span class="stat-num">14%</span>
+            <span class="stat-label mono">Lower steady-state timing error</span>
+          </li>
+        </ul>
+        <p>
+          The role also covered requirements, documentation and
+          representation. I turned stakeholder requirements into interface
+          definitions and acceptance criteria, wrote the interface
+          specifications and test procedures for the quantum-to-classical
+          boundary and the node-to-server message set, and kept
+          traceability from design assumptions to test evidence. I
+          coordinated interfaces, scope and delivery milestones across
           physics, network engineering and outreach workstreams at four
-          partner institutions. The work is documented in papers, tutorials,
-          interface specifications, test procedures and runbooks so that a
-          multi-institution consortium can repeat it and hand it over.
+          partner institutions, prepared cost estimates, bills of materials
+          and vendor quotes for the platform, and represented the network
+          in Deutsche Telekom demonstrations and BMBF project reviews.
+        </p>
+        <p>
+          I mentored in-house and external engineers on the control
+          software and its applications, supported by runbooks, and
+          mentored quantum enthusiasts and industry professionals over nine
+          months in the QUARKS Tandem Mentoring Program. The work is
+          documented in papers, tutorials, interface specifications, test
+          procedures and runbooks so that a multi-institution consortium
+          can repeat it and hand it over.
         </p>
         <div class="photo-grid">
           <figure class="figure">
@@ -155,10 +227,11 @@
       </header>
       <div class="case-body">
         <p class="entry-note">
-          Three applications submitted in partnership with Deutsche Telekom
-          T-Labs. One is filed in the EU and two are in process. All three
-          deal with giving mobile networks trustworthy picosecond timing
-          without depending on satellites.
+          Four applications filed with Deutsche Telekom T-Labs in 2026,
+          covering time synchronization, shared randomness, scheduling and
+          quantum-derived resource allocation for 5G-Advanced and 6G
+          networks. The three listed here deal with giving mobile networks
+          trustworthy picosecond timing without depending on satellites.
         </p>
         <div class="entry">
           <h3>Quantum-Entangled Photon Timing for Coherent Joint Transmission</h3>
@@ -220,16 +293,23 @@
     <article class="case reveal" id="nokia-airtel">
       <header class="case-head">
         <p class="case-meta mono"><span class="mono-accent">2018-2021</span>, Nokia ION / Centdoor, Nigeria</p>
-        <h2>Nokia-Airtel IP-Microwave Pilot</h2>
+        <h2>Nokia-Airtel IP-RAN Microwave Pilot</h2>
         <p class="case-sub">Multi-site carrier deployment across radio and routing.</p>
       </header>
       <div class="case-body">
         <p>
           A carrier-scale deployment programme integrating IP/MPLS edge routing,
           Ethernet switching and microwave transport for Airtel's multi-site
-          network. Over the course of the programme I brought 400+ edge routers, switches and
-          microwave radios into service across the access layer, carrying QoS and
-          VPN tunnelling over microwave-radio transport.
+          network, carrying QoS and VPN tunnelling over microwave-radio
+          transport. I configured PTP (IEEE 1588) and SyncE on the IP-RAN
+          routers to distribute timing over the microwave backhaul.
+        </p>
+        <p>
+          The pilot was part of a wider body of deployment work. Across
+          multi-site carrier networks I deployed and commissioned 400+
+          network elements: Nokia 7750 SR, 7250 IXR, 7210 SAS and 7705 SAR
+          IP/MPLS routers and switches, and Wavence/9500 MPR microwave
+          radios.
         </p>
         <p>
           At that scale automation was necessary. I consolidated 250+ device
@@ -239,7 +319,7 @@
         <ul class="stats">
           <li>
             <span class="stat-num">400+</span>
-            <span class="stat-label mono">Network elements commissioned</span>
+            <span class="stat-label mono">Network elements commissioned across carrier networks</span>
           </li>
           <li>
             <span class="stat-num">250+</span>
@@ -264,10 +344,11 @@
           the way.
         </p>
         <p>
-          Most of the work was migration. I directed 25+ end-to-end traffic
-          cutovers, each planned, risk-assessed and executed with almost no
-          service impact, and managed 20+ Service-Aware firmware rollouts
-          with firewall policies, traffic filtering and access control
+          Most of the work was migration. I planned and ran 25+ live traffic
+          migrations end to end, each risk-assessed and executed with zero
+          customer impact, and ran 20+ service-aware router OS upgrades,
+          each as an operator-approved change on the live network. NAT,
+          firewall policies, traffic filtering and access control were
           configured to keep security posture and feature parity across the
           fleet.
         </p>
@@ -282,9 +363,41 @@
           </li>
           <li>
             <span class="stat-num">20+</span>
-            <span class="stat-label mono">Firmware rollouts</span>
+            <span class="stat-label mono">Router OS upgrades</span>
           </li>
         </ul>
+      </div>
+    </article>
+
+    <article class="case reveal" id="nokia-operations">
+      <header class="case-head">
+        <p class="case-meta mono"><span class="mono-accent">2018-2021</span>, Nokia ION / Centdoor, Nigeria</p>
+        <h2>Operations and Support</h2>
+        <p class="case-sub">On-call, change procedures and handover on live carrier networks.</p>
+      </header>
+      <div class="case-body">
+        <p>
+          Alongside deployment I carried an on-call rotation and performed
+          root cause analysis and post-incident reporting on
+          service-affecting events, working to ITIL incident, change and
+          problem management. I was the onsite and remote technical support
+          for the customer's network teams through deployment, acceptance
+          testing and fault isolation, escalating complex issues to higher
+          support tiers.
+        </p>
+        <p>
+          For each change window I authored the method of procedure and the
+          rollback plan, and ran acceptance test procedures through to
+          ready-for-service handover. Builds were validated in lab staging
+          before field rollout, and deployed sites were documented with
+          low-level designs and as-built records.
+        </p>
+        <p>
+          The protocol work across core and aggregation layers covered BGP,
+          IS-IS and OSPF, MPLS with LDP and RSVP-TE, segment routing, L3VPN
+          and L2VPN (VPRN, VPLS, VPWS), EVPN, multicast (PIM, IGMP), H-QoS,
+          BFD and fast reroute.
+        </p>
       </div>
     </article>
 

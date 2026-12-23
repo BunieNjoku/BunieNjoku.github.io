@@ -7,7 +7,7 @@
   <meta name="description" content="About Buniechukwu Njoku, a network and systems engineer and researcher in quantum communication and privacy-preserving AI. Background, education, skills and certifications.">
   <meta name="theme-color" content="#0b0b0c">
   <meta property="og:title" content="About | Bunie Njoku">
-  <meta property="og:description" content="Network engineer and quantum communication researcher at TU Dresden.">
+  <meta property="og:description" content="Network engineer and quantum communication researcher. TU Dresden, 2023-2026.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://bunienjoku.github.io/assets/img/presenting.jpg">
   <meta property="og:url" content="https://bunienjoku.github.io/about.html">
@@ -51,18 +51,23 @@
         <p>
           I started in production networks. At Nokia I spent three years
           deploying and migrating carrier IP/MPLS infrastructure: 400+
-          network elements commissioned, optical backbone capacity raised
-          from 10/40 to 100/400&nbsp;Gbit/s, and 25+ live traffic migrations with
-          near-zero service impact. Carrier work sets a high bar for calling
+          network elements commissioned, backbone capacity raised from
+          10/40 to 100/400&nbsp;Gbit/s, and 25+ live traffic migrations with
+          zero customer impact. I carried an on-call rotation, ran root
+          cause analysis on service-affecting events, and wrote the method
+          of procedure and rollback plan for each change window. Carrier
+          work sets a high bar for calling
           something finished. Someone who did not build the system should be
           able to operate it, and its failure behaviour should be understood.
         </p>
         <p>
           After a master's in advanced electronic systems at the Université
           de Bourgogne, I joined the Deutsche Telekom Chair of Communication
-          Networks at TU Dresden. I build the protocols, timing and
-          orchestration software that let our quantum testbed be operated
-          like a normal network.
+          Networks at TU Dresden as a research associate, from February
+          2023 to December 2026. I built the real-time control software,
+          timing and operations tooling that let the quantum testbed be
+          operated like a normal network, and ran it as the shared platform
+          for a workgroup of 30+ engineers and physicists.
         </p>
         <p>
           The testbed is a three-node hybrid quantum-classical framework
@@ -70,10 +75,10 @@
           relocatable, have integrated cryogenics, and sit in standard
           telecom racks. Synchronization derived from entanglement reaches
           picosecond precision in simulation, and on top of that
-          we run a quantum-secured architecture for privacy-preserving AI,
-          where federated learning traffic is protected with keys generated
-          on the quantum plane. Three patent applications with Deutsche
-          Telekom T-Labs came out of the timing work.
+          I designed a quantum-secured architecture for privacy-preserving
+          AI, where federated learning traffic is protected with keys
+          generated on the quantum plane. Four patent applications filed
+          with Deutsche Telekom T-Labs came out of this work.
         </p>
         <p>
           I also have a view on where the field's effort should go. Record
@@ -151,9 +156,9 @@
       </header>
       <div class="case-body">
         <div class="entry">
-          <span class="entry-when mono">now</span>
-          <h3>Dr.-Ing., Quantum Communication</h3>
-          <p>Technische Universität Dresden</p>
+          <span class="entry-when mono">2023-2026</span>
+          <h3>Doctoral candidate (PhD), Quantum Communication</h3>
+          <p>Technische Universität Dresden, thesis submission expected 2027</p>
         </div>
         <div class="entry">
           <span class="entry-when mono">2022</span>
@@ -180,16 +185,20 @@
           practice across Cisco, Juniper and Nokia platforms. The same years
           taught me to lean on gNMI/gRPC and SNMP telemetry for
           observability, and on packet-level fault isolation when a
-          migration starts going wrong.
+          migration starts going wrong. On the IP-RAN routers I also
+          configured PTP and SyncE to distribute timing over microwave
+          backhaul.
         </p>
         <p>
-          In the lab that stack supports research. I write the photon-event
+          In the lab that stack supported research. I wrote the photon-event
           processing and orchestration services for the QD-CamNetz testbed
-          in Python and Go, and use Ansible and Jenkins to keep experiment
+          in Python and Go, and used Ansible and Jenkins to keep experiment
           pipelines reproducible. The control plane is packaged with Docker
-          and Kubernetes. Designs are validated in simulated 5G environments
-          with ns-3, Open5GS and UERANSIM before they reach hardware, and
-          Precision Time Protocol underpins the synchronization work.
+          and Kubernetes. Designs were validated in simulated 5G environments
+          with ns-3, Open5GS and UERANSIM, and against a digital twin of the
+          network, before they reached hardware. Clocks were characterized
+          with Allan deviation, TDEV and MTIE against IEEE 1588 and ITU-T
+          requirements.
         </p>
         <p>
           The newest area is distributed AI. I treat federated learning,
@@ -210,12 +219,20 @@
       <div class="case-body case-body-wide">
         <ul class="skills">
           <li>
-            <h3>Routing &amp; transport</h3>
-            <p>BGP, IS-IS, OSPF, SRv6, MPLS/MPLS-TE, VXLAN/EVPN, QoS, PTP, IPv4/IPv6</p>
+            <h3>Support &amp; operations</h3>
+            <p>Fault isolation, root cause analysis, ITIL incident/change/problem management, on-call, post-incident reporting, method of procedure and rollback planning, lab staging, acceptance testing and ready-for-service handover</p>
+          </li>
+          <li>
+            <h3>Routing &amp; switching</h3>
+            <p>BGP, IS-IS, OSPF, MPLS with LDP and RSVP-TE, segment routing and SRv6, L3VPN and L2VPN (VPRN, VPLS, VPWS), VXLAN/EVPN, multicast (PIM, IGMP), H-QoS, BFD, fast reroute (LFA, TI-LFA), IPv4/IPv6, LACP, LLDP, TCP/IP</p>
+          </li>
+          <li>
+            <h3>Timing &amp; synchronization</h3>
+            <p>PTP (IEEE 1588), SyncE, ITU-T G.827x, DPLL/DCO, Allan deviation, TDEV, MTIE</p>
           </li>
           <li>
             <h3>Security &amp; cryptography</h3>
-            <p>Firewalls, traffic filtering and access control (ACL, AAA), network hardening, security operations, information reconciliation, privacy amplification, post-quantum / harvest-now-decrypt-later mitigation</p>
+            <p>NAT, firewall policy, traffic filtering and access control (ACL, AAA), IPsec and TLS VPNs, network hardening, security operations, information reconciliation, privacy amplification, post-quantum / harvest-now-decrypt-later mitigation</p>
           </li>
           <li>
             <h3>Quantum networking</h3>
@@ -227,15 +244,15 @@
           </li>
           <li>
             <h3>Automation &amp; software</h3>
-            <p>Python, Go, Ansible, Jenkins, REST APIs, protobuf, Git</p>
+            <p>Python (NumPy, SciPy, pandas, PyTorch), Go, Ansible, Jenkins, REST APIs, protobuf, Git</p>
           </li>
           <li>
             <h3>Management &amp; telemetry</h3>
-            <p>gNMI/gRPC, NETCONF, streaming telemetry, Grafana, Prometheus, SNMP, LLDP, LACP, Wireshark</p>
+            <p>NETCONF, YANG, gNMI/gRPC, SNMP, syslog, NetFlow/IPFIX, streaming telemetry, Grafana, Prometheus, Wireshark</p>
           </li>
           <li>
             <h3>Platforms</h3>
-            <p>Linux, Nokia SR OS, Nokia NSP, Juniper Junos, Cisco IOS-XR, Docker, Kubernetes, Google Cloud</p>
+            <p>Nokia SR OS (7750 SR, 7250 IXR, 7210 SAS, 7705 SAR), Wavence/9500 MPR microwave, Nokia NSP (WAN-SDN), Juniper Junos, Cisco IOS-XR, Linux, Windows, Docker, Kubernetes, Google Cloud</p>
           </li>
           <li>
             <h3>Lab &amp; simulation</h3>
@@ -244,10 +261,10 @@
         </ul>
         <h3 class="tags-label mono">Certifications</h3>
         <ul class="tags">
-          <li>Juniper Automation and DevOps Associate</li>
-          <li>Google Cloud Associate Cloud Engineer</li>
-          <li>Nokia Network Routing Specialist I</li>
-          <li>Cisco CCNA CyberOps</li>
+          <li>Nokia Network Routing Specialist I (2020)</li>
+          <li>Juniper Automation and DevOps Associate (2021)</li>
+          <li>Cisco CCNA CyberOps (2019)</li>
+          <li>Google Cloud Associate Cloud Engineer (2020)</li>
         </ul>
       </div>
     </section>
